@@ -1,0 +1,83 @@
+{
+  "random": {
+    "model_name": "xgboost",
+    "training_samples": 10000,
+    "test_samples": 200000,
+    "training_time_seconds": 7.043,
+    "accuracy": 1.0,
+    "precision": 0.998,
+    "recall": 1.0,
+    "f1_score": 0.999,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "confusion_matrix": [
+      [
+        196994,
+        6
+      ],
+      [
+        0,
+        3000
+      ]
+    ],
+    "true_negatives": 196994,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "true_positives": 3000,
+    "sampling_strategy": "random"
+  },
+  "stratified": {
+    "model_name": "xgboost",
+    "training_samples": 10000,
+    "test_samples": 200000,
+    "training_time_seconds": 6.885,
+    "accuracy": 1.0,
+    "precision": 0.997,
+    "recall": 1.0,
+    "f1_score": 0.9985,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "confusion_matrix": [
+      [
+        196991,
+        9
+      ],
+      [
+        0,
+        3000
+      ]
+    ],
+    "true_negatives": 196991,
+    "false_positives": 9,
+    "false_negatives": 0,
+    "true_positives": 3000,
+    "sampling_strategy": "stratified"
+  },
+  "cluster_based": {
+    "model_name": "xgboost",
+    "training_samples": 10000,
+    "test_samples": 200000,
+    "training_time_seconds": 6.145,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 0.9997,
+    "f1_score": 0.9998,
+    "roc_auc": 1.0,
+    "average_precision": 0.9997,
+    "confusion_matrix": [
+      [
+        197000,
+        0
+      ],
+      [
+        1,
+        2999
+      ]
+    ],
+    "true_negatives": 197000,
+    "false_positives": 0,
+    "false_negatives": 1,
+    "true_positives": 2999,
+    "sampling_strategy": "cluster_based"
+  }
+}

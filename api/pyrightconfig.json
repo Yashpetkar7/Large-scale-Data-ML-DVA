@@ -1,0 +1,11 @@
+{
+  "include": ["."],
+  "exclude": ["**/__pycache__"],
+  "stubPath": "./stubs",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "off",
+  "extraPaths": ["./stubs"]
+}
